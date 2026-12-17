@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11130f">
+    <meta name="description" content="Explore the lost symbols of legacy computing, made visible with a dedicated Unicode font.">
+    <title>Glyph Archive — Legacy Computing, decoded</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Glyph Archive home">
+        <span class="wordmark-mark" aria-hidden="true">⌘</span>
+        <span>GLYPH<span class="wordmark-light">ARCHIVE</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#atlas">The atlas</a>
+        <a href="#about">About the symbols</a>
+        <button class="nav-play" type="button" data-open-game>
+          <span aria-hidden="true">▶</span> Play the game
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> A FIELD GUIDE TO DIGITAL HISTORY</p>
+          <h1 id="hero-title">The lost<br>language of <em>machines.</em></h1>
+          <p class="hero-description">Before pixels had names, they had symbols. Meet the characters built for blocky screens, teleprinters, and computers that spoke in color.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#atlas">Explore the glyphs <span aria-hidden="true">↓</span></a>
+            <button class="button button-quiet" type="button" data-open-game><span aria-hidden="true">▶</span> Try the glyph game</button>
+          </div>
+          <div class="hero-note">
+            <span class="note-rule"></span>
+            <p>Two Unicode blocks.<br><strong>Hundreds of symbols, finally visible.</strong></p>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="A sample of legacy computing symbols">
+          <div class="art-label"><span>FIG. 01</span><span>GLYPH FIELD / 16:9</span></div>
+          <div class="glyph-collage" aria-hidden="true">
+            <span class="collage-glyph glyph-a">&#x1FB00;</span>
+            <span class="collage-glyph glyph-b">&#x1CC00;</span>
+            <span class="collage-glyph glyph-c">&#x1FB3C;</span>
+            <span class="collage-glyph glyph-d">&#x1CD00;</span>
+            <span class="collage-glyph glyph-e">&#x1FB90;</span>
+            <span class="collage-glyph glyph-f">&#x1CC40;</span>
+            <span class="collage-glyph glyph-g">&#x1CEB0;</span>
+            <span class="collage-glyph glyph-h">&#x1FB73;</span>
+            <span class="collage-cross">+</span>
+            <span class="scanline"></span>
+          </div>
+          <div class="art-footer">
+            <span>U+1FB00 — U+1FBFF</span>
+            <span class="art-footer-right">1CC00 / 1CEBF <span aria-hidden="true">↗</span></span>
+          </div>
+        </div>
+        <div class="hero-index" aria-hidden="true">NO. 001 <span>•</span> UNICODE FIELD NOTES</div>
+      </section>
+
+      <section class="intro-strip" id="about" aria-label="About this collection">
+        <div class="intro-item">
+          <span class="intro-number">01 /</span>
+          <p><strong>Legacy Computing</strong><br>Block elements &amp; symbols</p>
+        </div>
+        <div class="intro-item">
+          <span class="intro-number">02 /</span>
+          <p><strong>Legacy Computing Supplement</strong><br>Newly encoded machine marks</p>
+        </div>
+        <p class="intro-aside">These characters can look like empty boxes on ordinary screens.<br><span>We brought the right typeface.</span></p>
+      </section>
+
+      <section class="atlas-section" id="atlas" aria-labelledby="atlas-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">THE COLLECTION / 01—02</p>
+            <h2 id="atlas-title">A catalog of <em>almost-lost</em> symbols.</h2>
+          </div>
+          <p class="section-description">Tap any glyph to copy it. Use the filters to move between the original block and its supplement.</p>
+        </div>
+
+        <div class="atlas-toolbar">
+          <div class="filter-tabs" role="group" aria-label="Filter symbols by Unicode block">
+            <button class="filter-tab is-active" type="button" data-filter="all" aria-pressed="true">All glyphs <span data-count="all"></span></button>
+            <button class="filter-tab" type="button" data-filter="legacy" aria-pressed="false">Legacy Computing <span data-count="legacy"></span></button>
+            <button class="filter-tab" type="button" data-filter="supplement" aria-pressed="false">Supplement <span data-count="supplement"></span></button>
+          </div>
+          <label class="search-field">
+            <span class="sr-only">Search by Unicode code point</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="glyph-search" type="search" placeholder="Find a code point…" autocomplete="off" spellcheck="false">
+          </label>
+        </div>
+
+        <div class="catalog-meta">
+          <p id="results-label" aria-live="polite"></p>
+          <p class="font-status"><span class="status-dot"></span> PSEUDOGRAPHICA / ACTIVE</p>
+        </div>
+        <div class="glyph-grid" id="glyph-grid" aria-live="polite"></div>
+        <div class="catalog-footer">
+          <button class="button button-outline" id="load-more" type="button">Load more glyphs <span aria-hidden="true">↓</span></button>
+          <p>Glyphs set in BabelStone Pseudographica · Unicode 16.0 · <a class="font-source-link" href="https://www.babelstone.co.uk/Fonts/Download/BabelStonePseudographica.ttf" target="_blank" rel="noopener noreferrer">Official font download ↗</a></p>
+        </div>
+      </section>
+
+      <section class="game-banner" aria-labelledby="game-banner-title">
+        <div class="banner-glyphs" aria-hidden="true"><span>&#x1FB5E;</span><span>&#x1CD15;</span><span>&#x1FB72;</span></div>
+        <div class="banner-copy">
+          <p class="eyebrow">A LITTLE TEST FOR YOUR SHORT-TERM MEMORY</p>
+          <h2 id="game-banner-title">Can you keep the signal?</h2>
+          <p>Watch the glyphs. Remember the order. Send the sequence back.</p>
+        </div>
+        <button class="button button-lime" type="button" data-open-game>Start a round <span aria-hidden="true">↗</span></button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#"><span class="wordmark-mark" aria-hidden="true">⌘</span><span>GLYPH<span class="wordmark-light">ARCHIVE</span></span></a>
+      <p>KEEPING THE OLD MACHINES IN THE CONVERSATION.</p>
+      <a href="#about">About this archive <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <dialog class="game-dialog" id="game-dialog" aria-labelledby="game-title">
+      <div class="game-shell">
+        <div class="game-topline">
+          <p class="eyebrow eyebrow-dark">GLYPH ARCHIVE / MINI GAME</p>
+          <button class="icon-button" type="button" data-close-game aria-label="Close game">×</button>
+        </div>
+        <div class="game-heading">
+          <div>
+            <h2 id="game-title">Signal <em>sequence</em></h2>
+            <p>Watch the signal, then tap the glyphs in the same order.</p>
+          </div>
+          <div class="score-pill"><span>ROUND</span><strong id="round-number">—</strong></div>
+        </div>
+        <div class="game-board" id="game-board">
+          <div class="game-message" id="game-message" aria-live="polite">Ready when you are.</div>
+          <div class="sequence-preview" id="sequence-preview" aria-label="Sequence preview"></div>
+          <div class="game-tiles" id="game-tiles" aria-label="Choose a glyph"></div>
+        </div>
+        <div class="game-controls">
+          <p><span class="game-key">TIP</span> The sequence grows by one glyph each round.</p>
+          <button class="button button-lime" id="game-start" type="button">Start game <span aria-hidden="true">▶</span></button>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
